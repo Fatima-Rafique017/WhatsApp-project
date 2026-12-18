@@ -1,0 +1,128 @@
+
+.starred-messages-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.starred-messages-panel {
+  width: 100%;
+  max-width: 550px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  background: #202c33;
+  color: #e9edef;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.starred-messages-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  background: #111b21;
+  border-bottom: 1px solid #344047;
+}
+
+.starred-header-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #f7c843;
+}
+
+.starred-header-title h2 {
+  font-size: 18px;
+  color: #e9edef;
+  margin: 0;
+}
+
+.starred-close-btn {
+  background: transparent;
+  border: none;
+  color: #aebac1;
+  cursor: pointer;
+}
+
+.starred-messages-content {
+  padding: 15px;
+  overflow-y: auto;
+  min-height: 180px;
+}
+
+.starred-status {
+  text-align: center;
+  color: #aebac1;
+  padding: 30px;
+}
+
+.starred-empty {
+  text-align: center;
+  padding: 45px 20px;
+  color: #8696a0;
+}
+
+.starred-empty h3 {
+  color: #e9edef;
+  margin: 15px 0 8px;
+}
+
+.starred-empty p {
+  font-size: 13px;
+}
+
+.starred-message-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px;
+  border-bottom: 1px solid #344047;
+}
+
+.starred-message-icon {
+  color: #f7c843;
+}
+
+.starred-message-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.starred-message-details strong {
+  font-size: 13px;
+}
+
+.starred-message-details p {
+  margin: 6px 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.starred-message-details span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: #8696a0;
+}
+
+.unstar-message-btn {
+  background: transparent;
+  border: none;
+  color: #f7c843;
+  cursor: pointer;
+  padding: 7px;
+}
+
+.unstar-message-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

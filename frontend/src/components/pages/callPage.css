@@ -1,0 +1,149 @@
+
+.call-page {
+  min-height: 100vh;
+  background: #111b21;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.call-back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #202c33;
+  color: white;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.call-screen {
+  max-width: 900px;
+  min-height: 80vh;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.call-user-info {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.call-user-avatar,
+.audio-call-avatar {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  background: #374248;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+}
+
+.call-user-info h2 {
+  margin: 0 0 8px;
+}
+
+.call-user-info p {
+  color: #aebac1;
+  margin: 0;
+}
+
+.call-video-container {
+  width: 100%;
+  max-width: 750px;
+  height: 430px;
+  background: #202c33;
+  border-radius: 14px;
+  position: relative;
+  overflow: hidden;
+}
+
+.remote-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.remote-video-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #aebac1;
+}
+
+.local-video {
+  width: 155px;
+  height: 115px;
+  object-fit: cover;
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  border: 2px solid white;
+  border-radius: 10px;
+  background: #111;
+}
+
+.audio-call-avatar {
+  width: 150px;
+  height: 150px;
+}
+
+.call-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.call-control-button,
+.call-end-button {
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+}
+
+.call-control-button {
+  background: #374248;
+}
+
+.call-control-button.active {
+  background: #ea4335;
+}
+
+.call-end-button {
+  background: #ea4335;
+}
+
+.call-control-button:hover,
+.call-end-button:hover {
+  transform: scale(1.08);
+}
+
+@media (max-width: 600px) {
+  .call-video-container {
+    height: 300px;
+  }
+
+  .local-video {
+    width: 105px;
+    height: 85px;
+  }
+}

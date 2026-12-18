@@ -1,0 +1,99 @@
+
+/* DELETE MESSAGE MODAL */
+
+.delete-message-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 15px;
+}
+
+.delete-message-modal {
+  width: 100%;
+  max-width: 400px;
+  background: #202c33;
+  border-radius: 12px;
+  padding: 22px;
+  box-sizing: border-box;
+  color: #e9edef;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.delete-message-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.delete-message-icon {
+  color: #f15c6d;
+}
+
+.delete-message-close {
+  background: transparent;
+  border: none;
+  color: #aebac1;
+  cursor: pointer;
+}
+
+.delete-message-modal h3 {
+  margin: 18px 0 8px;
+  font-size: 19px;
+}
+
+.delete-message-modal p {
+  color: #aebac1;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.delete-message-preview {
+  background: #111b21;
+  padding: 12px;
+  border-radius: 7px;
+  margin: 16px 0;
+  color: #d1d7db;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.delete-message-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.delete-cancel-button,
+.delete-confirm-button {
+  border: none;
+  border-radius: 7px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.delete-cancel-button {
+  background: #374248;
+  color: #e9edef;
+}
+
+.delete-confirm-button {
+  background: #e5394f;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.delete-cancel-button:disabled,
+.delete-confirm-button:disabled,
+.delete-message-close:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

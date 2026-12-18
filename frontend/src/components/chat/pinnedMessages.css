@@ -1,0 +1,108 @@
+
+.pinned-messages-panel {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #161b22;
+  color: #e6edf3;
+  overflow: hidden;
+}
+
+.pinned-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px;
+  border-bottom: 1px solid #30363d;
+}
+
+.pinned-header > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pinned-header h3 {
+  font-size: 17px;
+  margin: 0;
+}
+
+.pinned-header button,
+.pinned-unpin-button {
+  background: transparent;
+  color: #c9d1d9;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.pinned-header button:hover,
+.pinned-unpin-button:hover {
+  background: #30363d;
+}
+
+.pinned-messages-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+}
+
+.pinned-empty {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #8b949e;
+  text-align: center;
+  gap: 10px;
+}
+
+.pinned-empty p {
+  color: #e6edf3;
+  margin: 0;
+  font-weight: 600;
+}
+
+.pinned-empty span {
+  font-size: 13px;
+}
+
+.pinned-message-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px;
+  margin-bottom: 10px;
+  background: #21262d;
+  border: 1px solid #30363d;
+  border-radius: 9px;
+}
+
+.pinned-message-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: #58a6ff;
+}
+
+.pinned-message-content p {
+  color: #e6edf3;
+  font-size: 14px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.pinned-message-content p span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.pinned-unpin-button {
+  flex-shrink: 0;
+}

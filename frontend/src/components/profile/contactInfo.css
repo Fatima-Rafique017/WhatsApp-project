@@ -1,0 +1,538 @@
+/* =========================================
+   WHATSAPP STYLE CONTACT INFO RIGHT PANEL
+========================================= */
+
+.contact-info-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: flex;
+  justify-content: flex-end;
+  align-items: stretch;
+  background: transparent;
+  padding: 0;
+}
+
+.contact-info-modal {
+  width: 400px;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100vh;
+  background: var(--panel-bg, #ffffff);
+  color: var(--text-color, #111b21);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 0;
+  box-shadow: -3px 0 12px rgba(0, 0, 0, 0.12);
+  animation: contactPanelOpen 0.22s ease;
+}
+
+@keyframes contactPanelOpen {
+  from {
+    transform: translateX(35px);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* HEADER */
+
+.contact-info-header {
+  height: 60px;
+  min-height: 60px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--panel-bg, #ffffff);
+  border-bottom: 1px solid var(--border-color, #e9edef);
+}
+
+.contact-info-header h3 {
+  flex: 1;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.contact-info-back,
+.contact-info-close {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  background: transparent;
+  color: inherit;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.contact-info-back:hover,
+.contact-info-close:hover {
+  background: var(--hover-bg, #f0f2f5);
+}
+
+/* SCROLLABLE CONTENT */
+
+.contact-info-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.contact-info-content * {
+  box-sizing: border-box;
+}
+
+/* PROFILE SECTION */
+
+.contact-info-profile {
+  width: 100%;
+  padding: 32px 20px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.contact-info-modal .contact-info-profile img.contact-info-avatar {
+  display: block !important;
+  width: 180px !important;
+  height: 180px !important;
+  min-width: 180px !important;
+  min-height: 180px !important;
+  max-width: 180px !important;
+  max-height: 180px !important;
+  flex: 0 0 180px !important;
+  object-fit: cover !important;
+  border-radius: 50% !important;
+  margin: 0 0 18px !important;
+  padding: 0 !important;
+}
+
+.contact-info-modal .contact-info-avatar-placeholder {
+  width: 180px !important;
+  height: 180px !important;
+  min-width: 180px;
+  min-height: 180px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #dfe5e7;
+  color: #54656f;
+  font-size: 65px;
+  margin-bottom: 18px;
+}
+
+.contact-info-profile h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.contact-info-about {
+  margin: 0;
+  font-size: 14px;
+  color: var(--secondary-text, #667781);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* AUDIO AND VIDEO CALLS */
+
+.contact-info-call-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 75px;
+  padding: 18px 15px;
+  border-top: 1px solid var(--border-color, #e9edef);
+  border-bottom: 1px solid var(--border-color, #e9edef);
+}
+
+.contact-info-call-actions button {
+  min-width: 65px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  color: #00a884;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.contact-info-call-actions button:hover {
+  opacity: 0.7;
+}
+
+/* SHARED MEDIA SECTION */
+
+.contact-info-shared {
+  padding: 22px 16px;
+  width: 100%;
+}
+
+.contact-info-shared h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 15px;
+}
+
+/* TABS */
+
+.contact-info-tabs {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color, #e9edef);
+  margin-bottom: 15px;
+}
+
+.contact-info-tab {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: var(--secondary-text, #667781);
+  cursor: pointer;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.contact-info-tab.active {
+  color: #00a884;
+  border-bottom-color: #00a884;
+}
+
+.contact-info-count {
+  font-size: 11px;
+}
+
+/* MEDIA GRID */
+
+.contact-info-media-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.contact-info-media-item {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  border: none;
+  border-radius: 3px;
+  background: #e9edef;
+  cursor: pointer;
+}
+
+.contact-info-media-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-info-video-preview {
+  width: 100%;
+  height: 100%;
+  background: #26343c;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+}
+
+.contact-info-video-preview span {
+  font-size: 12px;
+}
+
+.contact-info-video-icon {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  color: white;
+}
+
+/* EMPTY STATES */
+
+.contact-info-empty {
+  width: 100%;
+  padding: 35px 10px;
+  text-align: center;
+  color: var(--secondary-text, #667781);
+  font-size: 13px;
+}
+
+/* LINKS AND DOCUMENTS */
+
+.contact-info-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info-link-item,
+.contact-info-document-item {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 8px;
+  border-bottom: 1px solid var(--border-color, #e9edef);
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact-info-link-item:hover,
+.contact-info-document-item:hover {
+  background: var(--hover-bg, #f5f6f6);
+}
+
+.contact-info-item-icon,
+.contact-info-document-icon {
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: #e5f5ef;
+  color: #008f70;
+}
+
+.contact-info-document-icon {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.contact-info-item-details {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-info-item-name {
+  font-size: 13px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.contact-info-item-date {
+  font-size: 11px;
+  color: var(--secondary-text, #667781);
+}
+
+/* PRIVACY INFORMATION */
+
+.contact-info-security {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 20px;
+  border-top: 1px solid var(--border-color, #e9edef);
+  color: var(--secondary-text, #667781);
+}
+
+.contact-info-security strong {
+  font-size: 13px;
+  color: var(--text-color, #111b21);
+}
+
+.contact-info-security p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* FULL IMAGE PREVIEW */
+
+.contact-info-image-preview {
+  position: fixed;
+  inset: 0;
+  z-index: 3100;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px;
+}
+
+.contact-info-image-preview img {
+  max-width: 100%;
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+.contact-info-preview-close {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .contact-info-modal {
+    width: 100%;
+  }
+
+  .contact-info-profile {
+    padding-top: 28px;
+  }
+
+  .contact-info-modal .contact-info-profile img.contact-info-avatar,
+  .contact-info-modal .contact-info-avatar-placeholder {
+    width: 150px !important;
+    height: 150px !important;
+    min-width: 150px !important;
+    min-height: 150px !important;
+    max-width: 150px !important;
+    max-height: 150px !important;
+    flex-basis: 150px !important;
+  }
+}
+
+/* =====================================
+   APP THEME INTEGRATION
+===================================== */
+
+/* DARK THEME */
+.dark-theme .contact-info-modal {
+  background: #202c33;
+  color: #e9edef;
+}
+
+.dark-theme .contact-info-header {
+  background: #202c33;
+  color: #e9edef;
+  border-color: #2a3942;
+}
+
+.dark-theme .contact-info-call-actions,
+.dark-theme .contact-info-security,
+.dark-theme .contact-info-tabs {
+  border-color: #2a3942;
+}
+
+.dark-theme .contact-info-about,
+.dark-theme .contact-info-item-date,
+.dark-theme .contact-info-empty,
+.dark-theme .contact-info-tab {
+  color: #8696a0;
+}
+
+.dark-theme .contact-info-tab.active {
+  color: #00a884;
+}
+
+.dark-theme .contact-info-security strong {
+  color: #e9edef;
+}
+
+.dark-theme .contact-info-link-item,
+.dark-theme .contact-info-document-item {
+  border-color: #2a3942;
+}
+
+.dark-theme .contact-info-link-item:hover,
+.dark-theme .contact-info-document-item:hover {
+  background: #18252c;
+}
+
+.dark-theme .contact-info-back:hover {
+  background: rgba(134, 150, 160, 0.12);
+}
+
+/* LIGHT THEME */
+.light-theme .contact-info-modal {
+  background: #ffffff;
+  color: #111b21;
+}
+
+.light-theme .contact-info-header {
+  background: #ffffff;
+  color: #111b21;
+  border-color: #e9edef;
+}
+
+.light-theme .contact-info-call-actions,
+.light-theme .contact-info-security,
+.light-theme .contact-info-tabs {
+  border-color: #e9edef;
+}
+
+.light-theme .contact-info-about,
+.light-theme .contact-info-item-date,
+.light-theme .contact-info-empty,
+.light-theme .contact-info-tab {
+  color: #667781;
+}
+
+.light-theme .contact-info-tab.active {
+  color: #00a884;
+}
+
+.light-theme .contact-info-security strong {
+  color: #111b21;
+}
+
+.light-theme .contact-info-link-item,
+.light-theme .contact-info-document-item {
+  border-color: #e9edef;
+}
+
+.light-theme .contact-info-link-item:hover,
+.light-theme .contact-info-document-item:hover {
+  background: #f5f6f6;
+}
+
+.light-theme .contact-info-back:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* Only the right panel should receive clicks */
+.contact-info-overlay {
+  pointer-events: none;
+}
+
+.contact-info-modal {
+  pointer-events: auto;
+}
+
+.contact-info-image-preview {
+  pointer-events: auto;
+}
